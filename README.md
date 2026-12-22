@@ -17,18 +17,16 @@
 
 ## The numbers
 
-I'd rather show evidence than claim skills. Everything below is running in production.
+I'd rather show evidence than claim skills.
 
 <div align="center">
 
 | | |
 |---:|:---|
-| **188,000+** | answer sheets processed by SmartOMR |
-| **80+** | paying institutions on recurring plans |
-| **12** | applications deployed and in use |
+| **20+** | live applications |
+| **AI** | automation of day-to-day working processes |
+| **ERP** | business management system for manufacturing, currently building |
 | **99.9%** | uptime on a VPS I manage myself |
-| **400+** | employees tracked across 4 offices |
-| **1,639** | exam questions authored, bilingual |
 | **3+ yrs** | in software · **5+ yrs** running two retail businesses before it |
 
 </div>
@@ -37,7 +35,7 @@ I'd rather show evidence than claim skills. Everything below is running in produ
 
 ## About
 
-I build **multi-tenant SaaS that runs in production and stays there.** Two of the platforms I lead — an OMR grading engine and a biometric HR system — serve 80+ institutions and 400+ tracked employees between them. The rest I built solo, from a blank Prisma schema up to the interface people operate.
+I build **AI automation and ERP-style business systems** that take manual work out of daily operations. I also build multi-tenant SaaS, from the database schema up to the interface people operate.
 
 **I learned business before I learned software.** Five years co-founding and running two retail companies came first — procurement, pricing, suppliers, staff, and the very specific education you get from a deadline that costs money. It's why I read a brief for the business problem first and the ticket second, and why I'd rather ask an awkward question in week one than find the answer in production.
 
