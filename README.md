@@ -32,6 +32,9 @@ I learned business before software. Five years co-founding and running two retai
 
 - **[As Sunnah Store](https://assunnah.store)**: a live Bangla e-commerce store for modest Islamic clothing, with storefront, cash on delivery, order tracking and a full admin panel in one Next.js app.
 - **[jfzlp.com](https://jfzlp.com)**: corporate website for a label and printing manufacturer, built as a custom WordPress theme and plugin.
+- **[SmartOMR](https://smartomr.cloud)**: multi-tenant OMR grading SaaS with a visual sheet designer and batch processing.
+- **[HajiraPro](https://hajirapro.com)**: HR, attendance and payroll platform with biometric device integration.
+- **[ICT Shikhi](https://hscict.vercel.app)**: free bilingual HSC ICT learning platform with interactive labs and exam practice.
 
 ## What I build
 
