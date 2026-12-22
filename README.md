@@ -179,7 +179,7 @@ The whole grading pipeline packaged as an Electron application that talks to a *
 
 | | |
 |:---|:---|
-| **Production-hardened** | Every project listed is deployed and in use by a real organisation — not a demo |
+| **Production-hardened** | My flagship platforms are deployed and in real use — not a demo |
 | **Multi-tenant by design** | Isolation lives in the schema, enforced through RBAC guards, with every access logged |
 | **Hardware integration** | ZKTeco biometric terminals over ADMS; TWAIN scanners over a native binding |
 | **Four databases in anger** | Prisma across MySQL, PostgreSQL, MongoDB and SQLite |
