@@ -17,7 +17,9 @@
 
 ## About
 
-I build **AI automation and ERP-style business systems** that take manual work out of daily operations. I also build multi-tenant SaaS, from the database schema up to the interface people operate.
+Hi, I'm **Rafiqul Hasan Sakib**, a full-stack developer based in Dhaka, Bangladesh.
+
+I work mainly with **TypeScript, Next.js, React and Node.js**, backed by **PostgreSQL, MySQL and MongoDB**, and use **Python** and **PHP** where the job calls for them. I build from the database schema up to the interface people use, and deploy on Docker, Vercel or my own Ubuntu servers.
 
 **I learned business before I learned software.** Five years co-founding and running two retail companies came first — procurement, pricing, suppliers, staff, and the very specific education you get from a deadline that costs money. It's why I read a brief for the business problem first and the ticket second, and why I'd rather ask an awkward question in week one than find the answer in production.
 
