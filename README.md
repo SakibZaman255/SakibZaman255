@@ -27,6 +27,23 @@ I don't just ship features. I own the Ubuntu boxes, read the logs, and fix what 
 
 ---
 
+## What I build
+
+<div align="center">
+
+| Area | What it is |
+|:---|:---|
+| **AI automation** | Automating day-to-day working processes |
+| **ERP** *(currently building)* | A business management system for manufacturing |
+| **Design tools** *(in progress)* | Browser-based design for customers |
+| **E-commerce** | Jersey store, kids shop and fashion storefront |
+| **Management systems** | MIS, survey, finance, legal and invoicing applications |
+| **Learning & developer tools** | Interactive learning platforms, visualisers and schema tools |
+
+</div>
+
+---
+
 ## Stack
 
 <div align="center">
@@ -120,23 +137,6 @@ HR, attendance and payroll platform synced with biometric devices.
 Bilingual HSC ICT learning platform with interactive labs and exam practice.
 
 <sub>`Next.js` `React` `i18n`</sub>
-
----
-
-## What I build
-
-<div align="center">
-
-| Area | What it is |
-|:---|:---|
-| **AI automation** | Automating day-to-day working processes |
-| **ERP** *(currently building)* | A business management system for manufacturing |
-| **Design tools** *(in progress)* | Browser-based design for customers |
-| **E-commerce** | Jersey store, kids shop and fashion storefront |
-| **Management systems** | MIS, survey, finance, legal and invoicing applications |
-| **Learning & developer tools** | Interactive learning platforms, visualisers and schema tools |
-
-</div>
 
 ---
 
