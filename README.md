@@ -15,24 +15,6 @@
 
 ---
 
-## The numbers
-
-I'd rather show evidence than claim skills.
-
-<div align="center">
-
-| | |
-|---:|:---|
-| **20+** | live applications |
-| **AI** | automation of day-to-day working processes |
-| **ERP** | business management system for manufacturing, currently building |
-| **99.9%** | uptime on a VPS I manage myself |
-| **3+ yrs** | in software · **5+ yrs** running two retail businesses before it |
-
-</div>
-
----
-
 ## About
 
 I build **AI automation and ERP-style business systems** that take manual work out of daily operations. I also build multi-tenant SaaS, from the database schema up to the interface people operate.
@@ -77,80 +59,67 @@ I don't just ship features. I own the Ubuntu boxes, read the logs, and fix what 
 
 ---
 
+## The numbers
+
+I'd rather show evidence than claim skills.
+
+<div align="center">
+
+| | |
+|---:|:---|
+| **20+** | live applications |
+| **AI** | automation of day-to-day working processes |
+| **ERP** | business management system for manufacturing, currently building |
+| **99.9%** | uptime on a VPS I manage myself |
+| **3+ yrs** | in software · **5+ yrs** running two retail businesses before it |
+
+</div>
+
+---
+
 ## Flagship work
 
-### [As Sunnah Store](https://assunnah.store) — live e-commerce store
+### AI workflow automation
 
-A Bangla online store with its own checkout, order tracking and admin panel.
+Turns repetitive, manual office processes into automated ones.
+
+<sub>`Python` `FastAPI` `Anthropic API`</sub>
+
+### ERP for manufacturing *(currently building)*
+
+One business management system for day-to-day operations.
+
+<sub>`Next.js` `TypeScript` `PostgreSQL` `Drizzle`</sub>
+
+### [As Sunnah Store](https://assunnah.store)
+
+Live Bangla online store with checkout, order tracking and admin panel.
 
 <sub>`Next.js` `TypeScript` `PostgreSQL`</sub>
 
-### [jfzlp.com](https://jfzlp.com) — corporate website
+### [jfzlp.com](https://jfzlp.com)
 
-The website of a label and printing manufacturer, on a custom theme and plugin.
+Corporate website for a label and printing manufacturer.
 
 <sub>`WordPress` `PHP`</sub>
 
-### SmartOMR — commercial OMR processing SaaS
-`smartomr.cloud` · **80+ institutions · 188,000+ sheets · 95% grading time removed · 99.9% uptime**
+### [SmartOMR](https://smartomr.cloud)
 
-Institutions still grade multiple-choice exams by hand, one sheet at a time. SmartOMR takes the scanned stack instead: it detects every filled bubble with an image pipeline, grades against a configurable key, and returns per-student PDFs before the invigilator has left the hall.
+Multi-tenant OMR grading SaaS, with an offline desktop edition for direct scanner use.
 
-> **The hard part was never the reading** — it was making one codebase serve eighty institutions that each design their own sheet, run their own sets, and must never see each other's data.
+<sub>`Next.js` `MySQL` `Fabric.js` `Electron`</sub>
 
-- Visual OMR designer on a Fabric.js canvas — schools lay out their own bubble grids, corner anchors and answer regions, at A4 or A5
-- Image pipeline over Canvas API and Sharp, resolving marks under skew, smudge and inconsistent scan exposure
-- Batch engine grading 500+ sheets per run with automatic set detection across Sets A–E
-- Multi-tenant MySQL with per-organisation isolation, RBAC, credit balances and a full audit trail
+### [HajiraPro](https://hajirapro.com)
 
-**Hardest problems:** anchor detection on torn, folded and faintly photocopied sheets · mapping a scan back to the right student *and* question set every time · two operators uploading into one batch without corrupting either run.
+HR, attendance and payroll platform synced with biometric devices.
 
-<sub>`Next.js 16` `TypeScript` `MySQL` `Prisma` `Fabric.js` `Sharp` `NextAuth` · Ubuntu VPS · Nginx · PM2</sub>
+<sub>`Next.js` `PostgreSQL` `Prisma`</sub>
 
-<br/>
+### [ICT Shikhi](https://hscict.vercel.app)
 
-### HajiraPro — HR, attendance & payroll platform
-`hajirapro.com` · **400+ employees · 4 offices · real-time sync**
+Bilingual HSC ICT learning platform with interactive labs and exam practice.
 
-Attendance data lives inside biometric hardware, not the browser. HajiraPro runs **its own ADMS server** that ZKTeco fingerprint terminals push to directly, so punches from four offices land in the payroll engine the moment a finger touches the sensor.
-
-> **Payroll is where a rounding error becomes someone's rent.** Every rule — overtime bands, weekend and holiday handling, late grace, leave accrual — is modelled explicitly and covered by tests, because "roughly right" is not a payroll outcome.
-
-- A dedicated ADMS server process — a terse device push protocol, not a REST API, so the parser and handshake are hand-built
-- Duplicate and out-of-order punch reconciliation across offices with flaky connectivity
-- Tenant isolation audited route by route, not assumed
-- Nightly `node-cron` jobs reconciling absences against weekends and holidays
-
-<sub>`Next.js 16` `TypeScript` `PostgreSQL` `Prisma` `NextAuth v5` `node-zklib` `node-cron` `Jest`</sub>
-
-<br/>
-
-### ICT Shikhi — bilingual HSC ICT learning platform
-`hscict.vercel.app` · **145 syllabus sections · 1,639 questions · 45 interactive labs**
-
-The entire NCTB HSC ICT syllabus rewritten as structured bilingual content, then given something to look at. Every idea that's hard to picture gets a worked example, a textbook figure, or an animation that shows the mechanism instead of asserting it.
-
-> **Understand ICT, don't just memorise it.** That tagline is the architecture: content is typed data, not markup, so one `Topic` object feeds the lesson page, the search index, the quiz pool, the board exam paper, the revision sheet and progress tracking at once.
-
-- Every content string is a `{ en, bn }` value resolved by the `/[locale]/` route segment — a topic can't exist in one language only
-- 1,639 questions from a **single pool**, so six practice surfaces can never drift out of sync
-- A board exam simulator with a real MCQ paper, an OMR sheet and a clock
-- `npm run validate` self-checks the content — a topic pointing at a missing lab fails before the build does
-
-<sub>`Next.js 16` `React 19` `TypeScript` `Tailwind CSS` `i18n` `Canvas API`</sub>
-
-<br/>
-
-### SmartOMR Desktop — offline Electron build
-*v4.5 · built solo · no connection required*
-
-The whole grading pipeline packaged as an Electron application that talks to a **TWAIN scanner directly** and stores everything in local SQLite — for institutions that own a scanner and have no reliable internet.
-
-> Not a thin wrapper: the desktop build swaps MySQL for SQLite behind a second Prisma client, drives the scanner over a native TWAIN binding, and ships `sharp` and `canvas` as rebuilt native modules inside the installer.
-
-**Hardest problems:** `sharp` and `canvas` won't load from inside an ASAR archive without explicit unpacking and a rebuild against Electron's own headers · running Next.js as a desktop process with no server to call · driving a decades-old TWAIN C API from JavaScript.
-
-<sub>`Electron` `Next.js` `TypeScript` `SQLite` `Prisma` `TWAIN` `Sharp` `electron-builder`</sub>
+<sub>`Next.js` `React` `i18n`</sub>
 
 ---
 
